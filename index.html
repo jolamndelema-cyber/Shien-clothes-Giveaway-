@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claim Your $750 SHEIN Fashion Credit | Limited Time Offer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #ff3366;
+            --primary-dark: #e60052;
+            --secondary: #6a11cb;
+            --light: #f9f9f9;
+            --dark: #222;
+            --gray: #666;
+            --success: #2ecc71;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --radius: 12px;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 15px 0;
+            box-shadow: 0 4px 12px rgba(255, 51, 102, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            font-size: 32px;
+        }
+        
+        .tagline {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 2px;
+        }
+        
+        .header-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)), url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="%23ff3366" opacity="0.05"/></svg>');
+            background-size: cover;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            line-height: 1.2;
+        }
+        
+        .hero h1 span {
+            color: #ffeb3b;
+            background: linear-gradient(135deg, #ffeb3b, #ff9800);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .countdown {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: var(--radius);
+            display: inline-block;
+            margin: 30px 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .countdown-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .countdown-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .countdown-value {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: rgba(255, 255, 255, 0.2);
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            margin-bottom: 5px;
+        }
+        
+        .countdown-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Country Buttons Section */
+        .country-section {
+            padding: 60px 0;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto 50px;
+        }
+        
+        .country-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        
+        .country-button {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .country-button:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+            border-color: var(--primary);
+        }
+        
+        .country-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+        
+        .country-flag {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .country-name {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        .country-offer {
+            font-size: 1.1rem;
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(255, 51, 102, 0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 20px rgba(255, 51, 102, 0.4);
+            background: linear-gradient(135deg, var(--primary-dark), #5a0cb3);
+        }
+        
+        .btn-large {
+            padding: 18px 40px;
+            font-size: 1.3rem;
+        }
+        
+        /* Steps Section */
+        .steps-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9ff 0%, #f0f2ff 100%);
+        }
+        
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .step {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 800;
+            box-shadow: 0 5px 15px rgba(255, 51, 102, 0.3);
+        }
+        
+        .step-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .step-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        .step-description {
+            color: var(--gray);
+            font-size: 1.05rem;
+        }
+        
+        /* Testimonials */
+        .testimonials-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .testimonials-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial {
+            background: var(--light);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--primary);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+            color: var(--dark);
+        }
+        
+        .author-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9ff 0%, #f0f2ff 100%);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 50px auto 0;
+        }
+        
+        .faq-item {
+            background: white;
+            border-radius: var(--radius);
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .faq-question {
+            padding: 20px 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--dark);
+        }
+        
+        .faq-question:hover {
+            background: rgba(255, 51, 102, 0.05);
+        }
+        
+        .faq-answer {
+            padding: 0 30px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+            color: var(--gray);
+            line-height: 1.7;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 30px 30px;
+            max-height: 500px;
+        }
+        
+        .faq-toggle {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+            color: var(--primary);
+        }
+        
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #444;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .countdown-timer {
+                flex-wrap: wrap;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .country-buttons {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 51, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(255, 51, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 51, 102, 0);
+            }
+        }
+        
+        /* Country-specific colors */
+        .usa { border-top: 5px solid #3c3b6e; }
+        .uk { border-top: 5px solid #012169; }
+        .australia { border-top: 5px solid #012169; }
+        .canada { border-top: 5px solid #ff0000; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-crown"></i>
+                <div>
+                    SHEIN <div class="tagline">Fashion Revolution</div>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fas fa-gift"></i> Limited Time Offer
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content fade-in">
+            <h1>Claim Your <span>$750 SHEIN Fashion Credit</span></h1>
+            <p class="hero-subtitle">Exclusive offer for shoppers in USA, UK, Australia & Canada. Complete all steps to unlock your credit!</p>
+            
+            <div class="countdown">
+                <div class="countdown-title">Offer ends in:</div>
+                <div class="countdown-timer">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="days">03</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="hours">12</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="minutes">45</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="seconds">22</div>
+                        <div class="countdown-label">Seconds</div>
+                    </div>
+                </div>
+            </div>
+            
+            <p style="margin-top: 30px; font-size: 1.1rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                Complete all verification steps for your country to unlock your $750 SHEIN fashion credit. Use it on thousands of trendy clothing items, accessories, and home decor.
+            </p>
+        </div>
+    </section>
+
+    <!-- Country Selection Section -->
+    <section class="country-section">
+        <div class="container">
+            <h2 class="section-title">Select Your Country to Begin</h2>
+            <p class="section-subtitle">Click your country below to start the verification process. You must complete all steps to receive your $750 SHEIN credit.</p>
+            
+            <div class="country-buttons">
+                <!-- USA Button -->
+                <div class="country-button usa fade-in">
+                    <div class="country-flag">🇺🇸</div>
+                    <h3 class="country-name">United States</h3>
+                    <p class="country-offer">$750 SHEIN Credit + Free Shipping</p>
+                    <a href="https://glctrk.org/aff_c?offer_id=1113&aff_id=133467&source=Jost&country=US" class="btn pulse" id="usa-btn">Claim Your $750 Credit</a>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #666;"><i class="fas fa-check-circle"></i> Available for all 50 states</p>
+                </div>
+                
+                <!-- UK Button -->
+                <div class="country-button uk fade-in">
+                    <div class="country-flag">🇬🇧</div>
+                    <h3 class="country-name">United Kingdom</h3>
+                    <p class="country-offer">£600 SHEIN Credit + Express Delivery</p>
+                    <a href="https://glctrk.org/aff_c?offer_id=1113&aff_id=133467&source=Jost&country=UK" class="btn pulse" id="uk-btn">Claim Your £600 Credit</a>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #666;"><i class="fas fa-check-circle"></i> Includes Northern Ireland</p>
+                </div>
+                
+                <!-- Australia Button -->
+                <div class="country-button australia fade-in">
+                    <div class="country-flag">🇦🇺</div>
+                    <h3 class="country-name">Australia</h3>
+                    <p class="country-offer">AUD $1,100 SHEIN Credit</p>
+                    <a href="https://glctrk.org/aff_c?offer_id=1113&aff_id=133467&source=Jost&country=AU" class="btn pulse" id="australia-btn">Claim Your AUD $1,100</a>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #666;"><i class="fas fa-check-circle"></i> All territories included</p>
+                </div>
+                
+                <!-- Canada Button -->
+                <div class="country-button canada fade-in">
+                    <div class="country-flag">🇨🇦</div>
+                    <h3 class="country-name">Canada</h3>
+                    <p class="country-offer">CAD $1,000 SHEIN Credit</p>
+                    <a href="https://glctrk.org/aff_c?offer_id=1113&aff_id=133467&source=Jost&country=CA" class="btn pulse" id="canada-btn">Claim Your CAD $1,000</a>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #666;"><i class="fas fa-check-circle"></i> Available nationwide</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="font-size: 1.1rem; color: #666; max-width: 800px; margin: 0 auto 20px;">
+                    <i class="fas fa-shield-alt"></i> <strong>Secure Process:</strong> Your information is protected with 256-bit SSL encryption. SHEIN never shares your data with third parties.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="steps-section">
+        <div class="container">
+            <h2 class="section-title">Complete All 4 Steps to Get Your $750 Credit</h2>
+            <p class="section-subtitle">Follow these simple steps after clicking your country button to unlock your SHEIN fashion credit.</p>
+            
+            <div class="steps-container">
+                <div class="step fade-in">
+                    <div class="step-number">1</div>
+                    <div class="step-icon"><i class="fas fa-flag"></i></div>
+                    <h3 class="step-title">Select Your Country</h3>
+                    <p class="step-description">Click the button for your country (USA, UK, Australia, or Canada) to begin the process with correct currency and shipping options.</p>
+                </div>
+                
+                <div class="step fade-in">
+                    <div class="step-number">2</div>
+                    <div class="step-icon"><i class="fas fa-user-check"></i></div>
+                    <h3 class="step-title">Account Verification</h3>
+                    <p class="step-description">Create or verify your SHEIN account. You'll need to confirm your email address and location for eligibility.</p>
+                </div>
+                
+                <div class="step fade-in">
+                    <div class="step-number">3</div>
+                    <div class="step-icon"><i class="fas fa-clipboard-check"></i></div>
+                    <h3 class="step-title">Complete Short Survey</h3>
+                    <p class="step-description">Answer 5 quick questions about your fashion preferences. This helps SHEIN personalize your experience.</p>
+                </div>
+                
+                <div class="step fade-in">
+                    <div class="step-number">4</div>
+                    <div class="step-icon"><i class="fas fa-gift"></i></div>
+                    <h3 class="step-title">Receive Your Credit</h3>
+                    <p class="step-description">Your $750 fashion credit will be instantly added to your account. Start shopping thousands of trendy items!</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#country-buttons" class="btn btn-large pulse">Start Now - Select Your Country Above</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">What Shoppers Are Saying</h2>
+            <p class="section-subtitle">Real people who completed all steps and received their SHEIN credit</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonial fade-in">
+                    <p class="testimonial-text">"I completed the 4 steps and got my $750 credit! I've already ordered 3 dresses and 2 pairs of shoes. The process was so easy!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JS</div>
+                        <div class="author-info">
+                            <h4>Jessica S.</h4>
+                            <p>Los Angeles, USA • Verified Shopper</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial fade-in">
+                    <p class="testimonial-text">"As a student, this £600 credit was a game-changer! I got my entire winter wardrobe from SHEIN. The UK process took less than 5 minutes."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MT</div>
+                        <div class="author-info">
+                            <h4>Michael T.</h4>
+                            <p>London, UK • Verified Shopper</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial fade-in">
+                    <p class="testimonial-text">"The AUD $1,100 credit was real! I was skeptical at first, but after completing the steps, the credit showed up in my account immediately."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SA</div>
+                        <div class="author-info">
+                            <h4>Sarah A.</h4>
+                            <p>Sydney, Australia • Verified Shopper</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Get answers to common questions about the $750 SHEIN credit offer</p>
+            
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        Is this $750 SHEIN credit offer really free?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, the $750 fashion credit is completely free for eligible shoppers in USA, UK, Australia, and Canada. You just need to complete all 4 verification steps to qualify. No credit card required for the credit itself.
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        How long does it take to complete all steps?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Most users complete all 4 steps in 3-5 minutes. The verification is instant, and your credit is added to your SHEIN account immediately after completing the final step.
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        Why do I need to select my specific country?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Each country has different currency values (USD, GBP, AUD, CAD) and shipping considerations. Selecting your correct country ensures you get the right amount and applicable shipping options.
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        Can I use this credit with other SHEIN promotions?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! Your $750 fashion credit can be combined with existing SHEIN sales and promotions. This gives you even more savings on already discounted items.
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        How long is the credit valid once I claim it?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Your fashion credit is valid for 90 days from the date it's added to your account. This gives you plenty of time to browse and shop SHEIN's entire catalog.
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Ready to Claim Your $750 Credit?</h3>
+                <p style="font-size: 1.2rem; color: #666; max-width: 700px; margin: 0 auto 30px;">
+                    Don't miss out on this limited-time offer. Select your country above and complete all 4 steps to unlock your fashion credit today!
+                </p>
+                <a href="#country-buttons" class="btn btn-large pulse" style="font-size: 1.4rem; padding: 20px 50px;">
+                    <i class="fas fa-gift"></i> SELECT YOUR COUNTRY NOW
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SHEIN Fashion Credit</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Eligibility Requirements</a></li>
+                        <li><a href="#">Credit Terms</a></li>
+                        <li><a href="#">Shopping Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Country Offers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#usa-btn">USA: $750 Credit</a></li>
+                        <li><a href="#uk-btn">UK: £600 Credit</a></li>
+                        <li><a href="#australia-btn">Australia: AUD $1,100</a></li>
+                        <li><a href="#canada-btn">Canada: CAD $1,000</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                        <li><a href="#">Verification Help</a></li>
+                        <li><a href="#">Credit Issues</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Promotion Rules</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2023 SHEIN Fashion Credit Promotion. This is an independent promotional page. SHEIN is a registered trademark.</p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">This offer is available for a limited time only. Credit amounts are in local currency equivalents: $750 USD / £600 GBP / AUD $1,100 / CAD $1,000.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date();
+            const endDate = new Date(now.getTime() + (3 * 24 * 60 * 60 * 1000)); // 3 days from now
+            
+            const timeLeft = endDate - now;
+            
+            const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Initialize countdown
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+        
+        // Country button tracking
+        document.querySelectorAll('.country-button .btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const country = this.closest('.country-button').querySelector('.country-name').textContent;
+                console.log(`Country selected: ${country}`);
+                // In a real implementation, you would send this to analytics
+            });
+        });
+        
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all elements with fade-in class
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Add animation to country buttons with delay
+        document.querySelectorAll('.country-button').forEach((button, index) => {
+            button.style.animationDelay = `${index * 0.2}s`;
+        });
+        
+        // Pulse animation for CTA buttons
+        setInterval(() => {
+            document.querySelectorAll('.pulse').forEach(button => {
+                button.classList.remove('pulse');
+                setTimeout(() => {
+                    button.classList.add('pulse');
+                }, 50);
+            });
+        }, 4000);
+    </script>
+</body>
+</html>
